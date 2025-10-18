@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+  /* outline: 2px solid red; */
+}
+body {
+  background: linear-gradient(135deg, #6897ef, #e7d472, #d998ee);
+  height: 100vh;
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+  font-size: clamp(1.7rem, 4vw + 1rem, 5rem);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1 + div {
+  font-size: clamp(1.5rem, 4vw + 1rem, 5rem);
+  margin-bottom: 1rem;
+}
+button {
+  --light: 57%;
+  font-size: clamp(0.8rem, 2vw + 1rem, 1.8rem);
+  background: none;
+  outline: none;
+  border: 2px solid #d9b3e5;
+  cursor: pointer;
+  padding: 0.3em 0.7em;
+  border-radius: 7px;
+  box-shadow: 2px -2px 6px rgb(238, 238, 236);
+  color: white;
+  font-weight: 700;
+  transition: background-color 250ms ease-in-out;
+}
+button:hover {
+  --light: 40%;
+}
+button:nth-child(1) {
+  background-color: hsl(138, 78%, var(--light));
+}
+button:nth-child(2) {
+  background-color: hsl(345, 78%, var(--light));
+}
+button:nth-child(3) {
+  background-color: hsl(218, 78%, var(--light));
+}
